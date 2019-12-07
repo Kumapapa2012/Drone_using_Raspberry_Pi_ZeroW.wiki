@@ -1,5 +1,5 @@
 Welcome to the Drone_using_Raspberry_Pi_ZeroW wiki!
-
+![Photo0001](https://raw.githubusercontent.com/wiki/Kumapapa2012/Drone_using_Raspberry_Pi_ZeroW/images/Photo0001.jpg)
 # Motivation
 
 # Hardware
