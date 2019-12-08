@@ -1,7 +1,7 @@
 Welcome to the Drone_using_Raspberry_Pi_ZeroW wiki!
-![Photo0001](https://raw.githubusercontent.com/wiki/Kumapapa2012/Drone_using_Raspberry_Pi_ZeroW/images/Photo0001.jpg)
-![Photo0002](https://raw.githubusercontent.com/wiki/Kumapapa2012/Drone_using_Raspberry_Pi_ZeroW/images/Photo0002.jpg)
-![Photo0003](https://raw.githubusercontent.com/wiki/Kumapapa2012/Drone_using_Raspberry_Pi_ZeroW/images/Photo0003.jpg)
+![Photo0001](images/Photo0001.jpg)
+![Photo0002](images/Photo0002.jpg)
+![Photo0003](images/Photo0003.jpg)
 # Motivation
 
 # Hardware
@@ -56,12 +56,22 @@ This is useful to check your Pi Zero is up and running.
 $ sudo echo 'dtparam=act_led_trigger=heartbeat' >> /boot/config.txt
 ```
 After that, reboot it. You will see your green LED blinking.
-### 2. Raspi-config
+### 3. Raspi-config
 Enable Raspi Camera - for UV4L
+
 Disable Serial Console - for Telemetry
+
 Enable I2C - for Altutude Sensor.
 
-### 3. 
+After Reboot, Check if you can use /dev/serial0 and /dev/serial1
+```
+ $ ls -ld /dev/serial*
+drwxr-xr-x 4 root root 80 Dec  8 04:36 /dev/serial
+**lrwxrwxrwx 1 root root  5 Dec  8 04:36 /dev/serial0 -> ttyS0**
+**lrwxrwxrwx 1 root root  7 Dec  8 04:36 /dev/serial1 -> ttyAMA0**
+```
+
+### 4. 
 
 ### 3. Install UV4L
 Using Stretch version of UV4L. See also http://www.linux-projects.org/uv4l/installation/
