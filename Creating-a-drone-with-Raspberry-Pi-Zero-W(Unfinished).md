@@ -41,11 +41,30 @@ Connect
 I used Raspbian Buster as a base OS. But if you prefer Stretch it should be OK.
 ### 1. Install Raspbian Buster Lite
 Get Image from https://www.raspberrypi.org/downloads/raspbian/
-
+And configure Wifi and SSH.
+Omitting instruction here because it should be common.
+Also, create an account for development work. You may use default 'pi' account though.
+After you create your account, add user to these groups:
+* sudo
+* dialout
+### 2. Green LED flushing
+Make Pi Zero green LED flushing every time.
+When kernel is down, green LED stops blinking.
+This is useful to check your Pi Zero is up and running.
+```
+# Login to your Raspberry Pi Zero via SSH. Then:
+$ sudo echo 'dtparam=act_led_trigger=heartbeat' >> /boot/config.txt
+```
+After that, reboot it. You will see your green LED blinking.
 ### 2. Raspi-config
+Enable Raspi Camera - for UV4L
+Disable Serial Console - for Telemetry
+Enable I2C - for Altutude Sensor.
+
+### 3. 
 
 ### 3. Install UV4L
-Uses Stretch version of UV4L. See also http://www.linux-projects.org/uv4l/installation/
+Using Stretch version of UV4L. See also http://www.linux-projects.org/uv4l/installation/
 ```
 
 ```
